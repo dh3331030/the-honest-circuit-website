@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thehonestcircuit.dpdns.org/sitemap.xml

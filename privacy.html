@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy policy for The Honest Circuit and its YouTube uploader.">
+  <meta name="theme-color" content="#10151c">
+  <link rel="canonical" href="https://thehonestcircuit.dpdns.org/privacy.html">
+  <title>Privacy policy | The Honest Circuit</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html"><img src="profile.png" alt="" width="34" height="34">The Honest Circuit</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="privacy.html" aria-current="page">Privacy</a> <a href="terms.html">Terms</a> <a href="data-deletion.html">Data deletion</a></nav>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+<article class="prose"><h1>Privacy policy</h1>
+    <p class="lead">The Honest Circuit Uploader · Effective 8 December 2026</p>
+    <h2>Operator and website</h2>
+    <p>The Honest Circuit operates the uploader. For privacy requests, email <a href="mailto:calculatpebune@gmail.com">calculatpebune@gmail.com</a>. This informational website has no sign-in, contact form, analytics, advertising, tracking scripts or application cookies. GitHub Pages receives requests to deliver the site and logs visitors’ IP addresses for security. See the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>. If you email us, we receive your address and what you send and use it to handle your request.</p>
+    <h2>Google authorization and YouTube data</h2>
+    <p>The Windows application uses Google OAuth and YouTube API Services. It requests <code>youtube.force-ssl</code>. Google grants broader YouTube permissions with this scope than the uploader uses. The uploader reads the authorized channel’s ID and title, inserts approved videos, and optionally sets thumbnails or inserts captions. It receives upload IDs and visibility or schedule details and can display them in the terminal. For Shorts with thumbnails, it checks the uploaded video’s processing status before attaching the thumbnail.</p>
+    <p>The operator selects the video and associated assets and metadata, including title, description, tags, category, audience designation, visibility and any publication time. The uploader sends them to Google to complete the approved upload. Uploaded videos are hosted by YouTube under the channel’s settings and Google’s policies.</p>
+    <h2>Storage and security</h2>
+    <p>Access and refresh credentials are encrypted with Windows Data Protection API under the signed-in Windows account and stored under that account’s local application data. The desktop client configuration is a separate file. Access can refresh while the grant is active. The public website has no connection to the token store.</p>
+    <p>Source videos and metadata stay in the operator’s selected folders, which may sync through OneDrive. Current bundle receipts record completion and an approval fingerprint. Older receipts may also contain video IDs, links and publishing metadata and should be removed during migration. The uploader does not configure persistent API logging. Terminal capture or task logging set up by the operator may retain output. Retained YouTube API data in these logs must be deleted or refreshed within 30 days where applicable, or sooner when required after a deletion request or revocation.</p>
+    <h2>Sharing and retention</h2>
+    <p>The uploader sends authorization and upload data to Google and YouTube. It does not send Google or YouTube API data to AI models or stock-media providers. Production tools used before the upload are separate from this OAuth flow. We retain encrypted credentials while access is needed and the grant is active. Channel lookups and API responses are processed during the run. The use and transfer of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including its Limited Use requirements where applicable.</p>
+    <h2>Revocation, deletion and requests</h2>
+    <p>Withdraw access with the uploader’s disconnect command or through <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>. See <a href="data-deletion.html">data deletion</a> for instructions and timelines. To request access to, correction of or deletion of related information, email <a href="mailto:calculatpebune@gmail.com">calculatpebune@gmail.com</a>. We may confirm that you control the relevant account. Keep credentials out of your message.</p>
+    <p>We publish changes here and update the effective date. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>, <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and <a href="https://developers.google.com/youtube/terms/api-services-terms-of-service">YouTube API Services Terms of Service</a>.</p></article>
+  </main>
+  <footer><div class="wrap bar"><span>The Honest Circuit</span><a href="mailto:calculatpebune@gmail.com">calculatpebune@gmail.com</a></div></footer>
+</body>
+</html>

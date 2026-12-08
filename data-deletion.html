@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Data deletion for The Honest Circuit and its YouTube uploader.">
+  <meta name="theme-color" content="#10151c">
+  <link rel="canonical" href="https://thehonestcircuit.dpdns.org/data-deletion.html">
+  <title>Data deletion | The Honest Circuit</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header><div class="wrap bar">
+    <a class="brand" href="index.html"><img src="profile.png" alt="" width="34" height="34">The Honest Circuit</a>
+    <nav aria-label="Main navigation"><a href="index.html">Home</a> <a href="privacy.html">Privacy</a> <a href="terms.html">Terms</a> <a href="data-deletion.html" aria-current="page">Data deletion</a></nav>
+  </div></header>
+  <main id="main" class="wrap" tabindex="-1">
+<article class="prose"><h1>Data deletion</h1>
+    <p class="lead">Revoke access and remove data from the desktop uploader.</p>
+    <ol>
+      <li><h2>Disconnect from Google</h2><p>On the Windows account that authorized the uploader, run this command from the project folder. On successful revocation, it removes the encrypted token.</p><pre><code>.venv/Scripts/python.exe scripts/upload_youtube.py --disconnect</code></pre></li>
+      <li><h2>Revoke in your browser if needed</h2><p>Open <a href="https://security.google.com/settings/security/permissions">Google Account permissions</a>, select The Honest Circuit Uploader and remove access. Then remove the saved token with this command.</p><pre><code>.venv/Scripts/python.exe scripts/upload_youtube.py --delete-local</code></pre></li>
+      <li><h2>Remove older or separately saved copies</h2><p>Remove legacy <code>.youtube_token.json</code> or custom token files, older <code>upload-manifest.json</code> files containing video IDs or URLs, and any terminal logs you exported containing uploader data. Check synchronized copies and backups you control. Keep original media and metadata only if still needed.</p></li>
+      <li><h2>Request help or deletion</h2><p>Email <a href="mailto:calculatpebune@gmail.com">calculatpebune@gmail.com</a> with the affected channel and the data you want removed. Keep passwords and tokens out of the message. We remove data we control as soon as possible, within seven calendar days of a deletion request or in-app revocation. After revocation using Google’s settings, remove remaining related API data as soon as possible and within 30 calendar days.</p></li>
+    </ol>
+    <h2>Delete a video from YouTube</h2><p>Local deletion and disconnection leave YouTube-hosted videos intact. To remove an uploaded video, sign in to the correct channel in <a href="https://studio.youtube.com/">YouTube Studio</a>, open <strong>Content</strong>, then use the video’s menu to choose <strong>Delete forever</strong>.</p></article>
+  </main>
+  <footer><div class="wrap bar"><span>The Honest Circuit</span><a href="mailto:calculatpebune@gmail.com">calculatpebune@gmail.com</a></div></footer>
+</body>
+</html>
